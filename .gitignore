@@ -1,0 +1,25 @@
+# --- Waterbirds dataset (download separately, see README) ---
+# All 200 per-class image folders look like "001.Black_footed_Albatross/", …, "200.Common_Yellowthroat/"
+[0-9][0-9][0-9].*/
+metadata.csv
+RELEASE_v1.0.txt
+
+# --- Paper PDF (copyright — not redistributed) ---
+*.pdf
+
+# --- Generated artifacts (caches, checkpoints, temp scripts) ---
+ilc_cache*/
+ilc_cache_erm17/
+ilc_cache_erm8pca/
+*.pt
+__pycache__/
+_smoke*.py
+_dump.py
+_full_dump.txt
+.ipynb_checkpoints/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
